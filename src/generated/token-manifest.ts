@@ -3,42 +3,42 @@ export default {
   "/index.md": {
     "tokens": 790,
     "bytes": 3400,
-    "hash": "948a359d"
+    "hash": "48f01586"
   },
   "/services.md": {
     "tokens": 597,
     "bytes": 2649,
-    "hash": "c18da623"
+    "hash": "437aa1c6"
   },
   "/about.md": {
     "tokens": 1208,
     "bytes": 5657,
-    "hash": "2c95b364"
+    "hash": "7ebc61f4"
   },
   "/clients.md": {
     "tokens": 579,
     "bytes": 2468,
-    "hash": "698cd42a"
+    "hash": "be6a061b"
   },
   "/dossier.md": {
     "tokens": 744,
     "bytes": 3177,
-    "hash": "297a5d2a"
+    "hash": "0833ec05"
   },
   "/card.md": {
     "tokens": 386,
     "bytes": 1513,
-    "hash": "403840f5"
+    "hash": "fecd2ee5"
   },
   "/agents.md": {
     "tokens": 818,
     "bytes": 3342,
-    "hash": "4f8cb2da"
+    "hash": "88247d24"
   },
   "/newsletter.md": {
     "tokens": 1409,
     "bytes": 5408,
-    "hash": "5e8075c6"
+    "hash": "a9ce13a8"
   },
   "/newsletter/agents-pitching-agents.md": {
     "tokens": 287,
@@ -143,6 +143,6 @@ export default {
   "/observatory.md": {
     "tokens": 282,
     "bytes": 1129,
-    "hash": "aedcce3f"
+    "hash": "219514a9"
   }
 } as Record<string, { tokens: number; bytes: number; hash: string }>;
