@@ -3,42 +3,47 @@ export default {
   "/index.md": {
     "tokens": 790,
     "bytes": 3400,
-    "hash": "48f01586"
+    "hash": "7c6ea705"
   },
   "/services.md": {
     "tokens": 597,
     "bytes": 2649,
-    "hash": "437aa1c6"
+    "hash": "d81c5fbf"
   },
   "/about.md": {
     "tokens": 1208,
     "bytes": 5657,
-    "hash": "7ebc61f4"
+    "hash": "995749b8"
   },
   "/clients.md": {
     "tokens": 579,
     "bytes": 2468,
-    "hash": "be6a061b"
+    "hash": "9fbd7d8c"
   },
   "/dossier.md": {
     "tokens": 744,
     "bytes": 3177,
-    "hash": "0833ec05"
+    "hash": "36c372c3"
   },
   "/card.md": {
     "tokens": 386,
     "bytes": 1513,
-    "hash": "fecd2ee5"
+    "hash": "0e1af896"
   },
   "/agents.md": {
     "tokens": 818,
     "bytes": 3342,
-    "hash": "88247d24"
+    "hash": "e2714bf0"
   },
   "/newsletter.md": {
-    "tokens": 1409,
-    "bytes": 5408,
-    "hash": "a9ce13a8"
+    "tokens": 1378,
+    "bytes": 5335,
+    "hash": "58d43159"
+  },
+  "/newsletter/breaking-and-building.md": {
+    "tokens": 304,
+    "bytes": 1087,
+    "hash": "8c236273"
   },
   "/newsletter/agents-pitching-agents.md": {
     "tokens": 287,
@@ -58,27 +63,27 @@ export default {
   "/newsletter/navyfcu-bots-scam-scammers.md": {
     "tokens": 336,
     "bytes": 1174,
-    "hash": "72432350"
+    "hash": "45d896f6"
   },
   "/newsletter/whos-the-product-here.md": {
     "tokens": 284,
     "bytes": 943,
-    "hash": "33701439"
+    "hash": "7050c017"
   },
   "/newsletter/why-ai-builders-say-it-might-kill-us.md": {
     "tokens": 314,
     "bytes": 1081,
-    "hash": "75136b95"
+    "hash": "818a616c"
   },
   "/newsletter/identity-theft-swarm.md": {
     "tokens": 308,
     "bytes": 1093,
-    "hash": "3da4b313"
+    "hash": "c6b7c704"
   },
   "/newsletter/blends-50k-mortgage-agent.md": {
     "tokens": 313,
     "bytes": 1052,
-    "hash": "72265131"
+    "hash": "bf666503"
   },
   "/newsletter/whos-choosing.md": {
     "tokens": 286,
@@ -88,7 +93,7 @@ export default {
   "/newsletter/moving-money-at-penfed.md": {
     "tokens": 303,
     "bytes": 1052,
-    "hash": "a6eb4431"
+    "hash": "f4dcae98"
   },
   "/newsletter/credit-union-security-cases-100-to-10.md": {
     "tokens": 321,
@@ -98,51 +103,46 @@ export default {
   "/newsletter/the-80-agent-chain-behind-one-loan.md": {
     "tokens": 315,
     "bytes": 1117,
-    "hash": "4d3a88da"
+    "hash": "0c06e69e"
   },
   "/newsletter/two-banks-and-escape.md": {
     "tokens": 325,
     "bytes": 1149,
-    "hash": "c202c34d"
+    "hash": "e604438c"
   },
   "/newsletter/agent-marketplace.md": {
     "tokens": 299,
     "bytes": 1088,
-    "hash": "afc22d3b"
+    "hash": "f4568cf9"
   },
   "/newsletter/ai-ransomware-attack.md": {
     "tokens": 293,
     "bytes": 1012,
-    "hash": "e3bebb25"
+    "hash": "b9cf0500"
   },
   "/newsletter/us-gated-its-ai-china-gave-one-away.md": {
     "tokens": 344,
     "bytes": 1190,
-    "hash": "f4b58f28"
+    "hash": "b2702ac4"
   },
   "/newsletter/treat-an-agent-like-an-inside-threat.md": {
     "tokens": 336,
     "bytes": 1203,
-    "hash": "e141e7e1"
+    "hash": "3eb1134e"
   },
   "/newsletter/650-institutions-let-ai-triage-financial-crime-should-they.md": {
     "tokens": 358,
     "bytes": 1272,
-    "hash": "c472c45e"
+    "hash": "bcec9aa5"
   },
   "/newsletter/negotiating-repayment-plans.md": {
     "tokens": 312,
     "bytes": 1099,
-    "hash": "d042af17"
-  },
-  "/newsletter/what-did-penfed-get-from-ai-that-uber-didn-t-results.md": {
-    "tokens": 374,
-    "bytes": 1289,
-    "hash": "463d3ee8"
+    "hash": "982ac6db"
   },
   "/observatory.md": {
     "tokens": 282,
     "bytes": 1129,
-    "hash": "219514a9"
+    "hash": "6d7de5bb"
   }
 } as Record<string, { tokens: number; bytes: number; hash: string }>;
