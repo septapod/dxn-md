@@ -3,42 +3,47 @@ export default {
   "/index.md": {
     "tokens": 790,
     "bytes": 3400,
-    "hash": "7c6ea705"
+    "hash": "79e720ec"
   },
   "/services.md": {
     "tokens": 597,
     "bytes": 2649,
-    "hash": "d81c5fbf"
+    "hash": "3d665a77"
   },
   "/about.md": {
     "tokens": 1208,
     "bytes": 5657,
-    "hash": "995749b8"
+    "hash": "76badfc6"
   },
   "/clients.md": {
     "tokens": 579,
     "bytes": 2468,
-    "hash": "9fbd7d8c"
+    "hash": "66cadfa9"
   },
   "/dossier.md": {
     "tokens": 744,
     "bytes": 3177,
-    "hash": "36c372c3"
+    "hash": "08491386"
   },
   "/card.md": {
     "tokens": 386,
     "bytes": 1513,
-    "hash": "0e1af896"
+    "hash": "62baa076"
   },
   "/agents.md": {
     "tokens": 818,
     "bytes": 3342,
-    "hash": "e2714bf0"
+    "hash": "8da33c95"
   },
   "/newsletter.md": {
-    "tokens": 1378,
-    "bytes": 5335,
-    "hash": "58d43159"
+    "tokens": 1376,
+    "bytes": 5316,
+    "hash": "71d57c74"
+  },
+  "/newsletter/encryption-broken-but-holding.md": {
+    "tokens": 271,
+    "bytes": 929,
+    "hash": "35af1249"
   },
   "/newsletter/breaking-and-building.md": {
     "tokens": 304,
@@ -135,14 +140,9 @@ export default {
     "bytes": 1272,
     "hash": "bcec9aa5"
   },
-  "/newsletter/negotiating-repayment-plans.md": {
-    "tokens": 312,
-    "bytes": 1099,
-    "hash": "982ac6db"
-  },
   "/observatory.md": {
     "tokens": 282,
     "bytes": 1129,
-    "hash": "6d7de5bb"
+    "hash": "aa3ee58e"
   }
 } as Record<string, { tokens: number; bytes: number; hash: string }>;

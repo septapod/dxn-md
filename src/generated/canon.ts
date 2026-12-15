@@ -4,9 +4,9 @@ import type { GeneratedCanon } from "../ask/answer.js";
 const generated: GeneratedCanon = {
   "canon_hash": "711c9ea8be6a",
   "latest_issue": {
-    "title": "Lloyd’s wants to price an AI disaster",
-    "link": "https://ai4fis.beehiiv.com/p/breaking-and-building",
-    "date": "2026-12-04"
+    "title": "Broken, but holding: What AI did to encryption",
+    "link": "https://ai4fis.beehiiv.com/p/encryption-broken-but-holding",
+    "date": "2026-12-08"
   },
   "canon": {
     "bio": {
